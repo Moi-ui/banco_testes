@@ -1,0 +1,12 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    background: blueviolet;
+}
+form{
+    display: grid;
+    padding: 50px;
+    background: white;
+    border-radius: 30px;
+}
