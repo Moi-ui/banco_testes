@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teste de Conexão PostgreSQL</title>
+    <link rel="stylesheet" href="{{url_for('static', filename='style.css')}}">
+</head>
+<body>
+    <form method="POST" action="/testar_conexao">
+        <h1 style="color:blueviolet;">CONEXÃO COM BANCO</h1>
+        <label for="user">Usuário:</label>
+        <input type="text" name="user" id="user" placeholder="Digite o nome de usuario">
+        <label for="password">Senha:</label>
+        <input type="password" name="password" id="password" placeholder="Digite a senha do banco">
+        <label for="host">Host:</label>
+        <input type="text" name="host" id="host" placeholder="localhost">
+        <label for="port">Porta:</label>
+        <input type="text" name="port" id="port" placeholder="5432">
+        <label for="database">Nome do Banco de Dados:</label>
+        <input type="text" name="database" id="database" placeholder="Digite o nome do banco">
+        <button type="submit">Testar</button>
+        <br><br>
+        {% if mensagem %}
+        <div class="mensagem">{{mensagem}}</div>
+        {% endif %}
+    </form>
+</body>
+</html>

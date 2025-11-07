@@ -1,12 +1,60 @@
+*{
+    margin: 30;
+    padding: 30;
+    box-sizing: border-box;
+    font-family:monospace;
+}
 body{
     display: flex;
     justify-content: center;
     align-content: center;
-    background: blueviolet;
+    background: linear-gradient(blueviolet, violet);
 }
 form{
-    display: grid;
+    display: flex;
+    flex-direction: column;
     padding: 50px;
     background: white;
     border-radius: 30px;
+    justify-items: center;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.3)
+    ;
+}
+
+input{
+    padding: 10px;
+    width: 250px;
+    margin: 10px;
+    border-radius: 30px;
+    border: none;
+    box-shadow: 3px 3px 7px rgba(0, 0, 0, 0.5)
+    ;
+}
+
+button{
+    padding: 10px;
+    width: 250px;
+    margin: 10px;
+    border-radius: 30px;
+    border: none;
+    background: blueviolet;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    box-shadow: 3px 3px 7px rgba(0, 0, 0, 0.5)
+}
+label{
+    margin: 10px;
+    font-size: 20px;
+    color: blueviolet
+}
+
+.mensagem{
+    font-size: 18px;
+    color: red;
+    margin: 10px;
+    text-align: center;
+    border: 1px solid red;
+    padding: 10px;
+    border-radius: 10px;
 }
