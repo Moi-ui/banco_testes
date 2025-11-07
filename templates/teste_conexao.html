@@ -21,8 +21,10 @@
         <input type="text" name="database" id="database" placeholder="Digite o nome do banco">
         <button type="submit">Testar</button>
         <br><br>
-        {% if mensagem %}
-        <div class="mensagem">{{mensagem}}</div>
+        {% if mensagem == "Conexão bem-sucedida!" %}
+        <div id="mensagem">{{mensagem}}</div>
+        {% else %}
+        <div id="error">{{mensagem}}</div>
         {% endif %}
     </form>
 </body>
